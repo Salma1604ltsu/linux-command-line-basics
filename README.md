@@ -176,3 +176,9 @@ Screenshots of the terminal execution can be added to this repository to demonst
 ## Learning Outcome
 
 This lab demonstrates basic Linux command-line skills including filesystem navigation, directory and file creation, writing and reading files, and searching text using `grep`.
+
+## Lab files
+
+- [Screenshot 1](./Screenshot%202026-08-18%20052849.png)
+- [Screenshot 2](./Screenshot%202026-08-18%20053109.png)
+- [Screenshot 3](./Screenshot%202026-08-18%20053210.png)
